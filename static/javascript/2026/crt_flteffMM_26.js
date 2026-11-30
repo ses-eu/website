@@ -5,7 +5,7 @@
 var crt_flteffMM = new google.visualization.ChartWrapper({
     chartType: 'LineChart',
     containerId: 'crt_flteffMM_26',
-    dataSourceUrl: 'https://docs.google.com/spreadsheets/d/1kE6jI2AWYbe3fmWf5J_Xs6CqL26xVdDwOawqkk7v06A/edit?usp=sharing&sheet=FLT_EFF_MM&range=A5:E101&tq=where%20E%3D1',
+    dataSourceUrl: 'https://docs.google.com/spreadsheets/d/1Yizslur_sbSCA1P7ruw4ItjG1rvXbwjmU2v7BWoH_E8/edit?usp=sharing&sheet=FLT_EFF_MM&range=A5:E101&tq=where%20E%3D1',
     options: {
         width: 450,
         height: 190,

@@ -4,7 +4,7 @@
   var tbl_ertSU = new google.visualization.ChartWrapper({
     chartType: 'Table',
     containerId: 'tbl_ertSU_26',
-    dataSourceUrl: 'https://docs.google.com/spreadsheets/d/1svvABJprwEUG-fUylD0MEyT4Wj-t77rI4wZm1gUanMc/edit?usp=sharing&sheet=ERT_SU_CZ&range=A5:I35',
+    dataSourceUrl: 'https://docs.google.com/spreadsheets/d/1K0gy2qRLnlQRqSqjT1WAIMIQyvKOPDdy_96rmhVPkX8/edit?usp=sharing&sheet=ERT_SU_CZ&range=A5:I35',
     options: {
         allowHtml: true,
         width: 470,

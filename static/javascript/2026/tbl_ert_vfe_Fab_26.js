@@ -5,7 +5,7 @@
 var tbl_ert_vfe = new google.visualization.ChartWrapper({
     chartType: 'Table',
     containerId: 'tbl_ert_vfe_Fab_26',
-    dataSourceUrl: 'https://docs.google.com/spreadsheets/d/1B_Fe3YxbRhy_5nJvBbB8oCUoQ8UDmYOR3eI8XtXx2wE/edit?usp=sharing&sheet=ERT_VFE_FAB&range=A5:D15&hl=en_GB',
+    dataSourceUrl: 'https://docs.google.com/spreadsheets/d/1wksb8Uih1DL9eFq22H3WaCG-hKt-vt_3vm6ELTSIKx0/edit?usp=sharing&sheet=ERT_VFE_FAB&range=A5:D15&hl=en_GB',
     options: {
         allowHtml: true,
         width: 460,

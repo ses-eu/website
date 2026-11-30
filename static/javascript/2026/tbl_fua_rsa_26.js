@@ -5,7 +5,7 @@
     var tbl_fua_rsa = new google.visualization.ChartWrapper({
         chartType: 'Table',
         containerId: 'tbl_fua_rsa_26',
-        dataSourceUrl: 'https://docs.google.com/spreadsheets/d/1Ro4PKEDzSKDGMNaaYWcJ6hA0eqD8FNY8YVMVlpHPp6Y/edit?usp=sharing&sheet=FUA_IND&range=A5:G37',
+        dataSourceUrl: 'https://docs.google.com/spreadsheets/d/1Ghrod6VOcj4tx7OEM-BXMC86IF5p7sAswiQyETRhpSQ/edit?usp=sharing&sheet=FUA_IND&range=A5:G37',
         options: {
             allowHtml: false,
             width: 460,

@@ -5,7 +5,7 @@
 var crt_ertdlyMM = new google.visualization.ChartWrapper({
     chartType: 'ComboChart',
     containerId: 'crt_ertdlyMM_26',
-    dataSourceUrl: 'https://docs.google.com/spreadsheets/d/1MJcSIfynyGQhKwgmxDZw6uRJeYWhu3acBhUbSFs2Ko4/edit?usp=sharing&sheet=ERT_ATFM_MM&range=A5:F101&tq=where%20F%3D1',
+    dataSourceUrl: 'https://docs.google.com/spreadsheets/d/1qCLX62LbCX5Y2tC2p9-6fmUz47pqh8oYrJ-l-i9jDgE/edit?usp=sharing&sheet=ERT_ATFM_MM&range=A5:F101&tq=where%20F%3D1',
     options: {
         width: 450,
         height: 190,

@@ -5,7 +5,7 @@
  var tbl_CapTrough_ACC = new google.visualization.ChartWrapper({
     chartType: 'Table',
     containerId: 'tbl_ertcap_through_26',
-    dataSourceUrl: 'https://docs.google.com/spreadsheets/d/1TeZWbFM8yhOVRFT0n2vbOxY0pYC1gArEF5V5JnRcQbk/edit?usp=sharing&sheet=CAP_ERT_ACC_THROUGH&range=A5:E54',
+    dataSourceUrl: 'https://docs.google.com/spreadsheets/d/17V1VOPQsK46F_hT5Te70pf5tjcVhdXMq943InJBNcgc/edit?usp=sharing&sheet=CAP_ERT_ACC_THROUGH&range=A5:E54',
     options: {
         allowHtml: false,
         width: 950,
