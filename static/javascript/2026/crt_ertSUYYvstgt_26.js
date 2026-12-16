@@ -5,7 +5,7 @@
   var crt_ertSUYYvstgt = new google.visualization.ChartWrapper({
     chartType: 'ComboChart',
     containerId: 'crt_ertSUYYvstgt_26',
-    dataSourceUrl: 'https://docs.google.com/spreadsheets/d/1svvABJprwEUG-fUylD0MEyT4Wj-t77rI4wZm1gUanMc/edit?usp=sharing&sheet=ERT_SU_CZ&range=A5:I35',
+    dataSourceUrl: 'https://docs.google.com/spreadsheets/d/1K0gy2qRLnlQRqSqjT1WAIMIQyvKOPDdy_96rmhVPkX8/edit?usp=sharing&sheet=ERT_SU_CZ&range=A5:I35',
     options: {
         width: 475,
         height: 400,

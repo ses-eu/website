@@ -5,7 +5,7 @@
     var tbl_txdly_APT = new google.visualization.ChartWrapper({
         chartType: 'Table',
         containerId: 'tbl_vfe_APT_26',
-        dataSourceUrl: 'https://docs.google.com/spreadsheets/d/1yST_ifxL0RSUzGZiLpHdBYJLtVO0-JeksodazyjPvhA/edit?usp=sharing&sheet=CDO_APT&range=A5:I194',
+        dataSourceUrl: 'https://docs.google.com/spreadsheets/d/1nYUeWMIYReKt4cPmKedU6yX6tfFJyp4TXJPbFdYwOP0/edit?usp=sharing&sheet=CDO_APT&range=A5:I194',
         options: {
             allowHtml: false,
             width: 950,

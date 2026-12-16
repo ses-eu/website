@@ -5,7 +5,7 @@
 var crt_ertdlyYY = new google.visualization.ChartWrapper({
     chartType: 'ComboChart',
     containerId: 'crt_ertdlyYY_26',
-    dataSourceUrl: 'https://docs.google.com/spreadsheets/d/1MJcSIfynyGQhKwgmxDZw6uRJeYWhu3acBhUbSFs2Ko4/edit?usp=sharing&alt=json&sheet=ERT_ATFM_YY&range=A5:H16',
+    dataSourceUrl: 'https://docs.google.com/spreadsheets/d/1qCLX62LbCX5Y2tC2p9-6fmUz47pqh8oYrJ-l-i9jDgE/edit?usp=sharing&alt=json&sheet=ERT_ATFM_YY&range=A5:H16',
     options: {
         width: 450,
         height: 190,

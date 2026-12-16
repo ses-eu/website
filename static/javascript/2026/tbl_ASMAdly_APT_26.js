@@ -5,7 +5,7 @@
  var tbl_ASMAdly_APT = new google.visualization.ChartWrapper({
     chartType: 'Table',
     containerId: 'tbl_ASMAdly_APT_26',
-    dataSourceUrl: 'https://docs.google.com/spreadsheets/d/1rSCGajfhpCuAFkdt5bNeFyD6YZWpMAESaDfEIEXiXP0/edit?usp=sharing&sheet=ASMA_APT&range=A5:G43',
+    dataSourceUrl: 'https://docs.google.com/spreadsheets/d/1wSDGK_V6369OYADI1fkscNI9jm8nNvWN-IN2fjMKuVk/edit?usp=sharing&sheet=ASMA_APT&range=A5:G43',
     options: {
         allowHtml: false,
         width: 950,
